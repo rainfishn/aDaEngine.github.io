@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="aDaEngine 阿达的个人游戏作品集，展示独立游戏作品、个人介绍与社区入口。" />
+    <meta name="theme-color" content="#303030" />
+    <title>aDaEngine 阿达｜个人游戏作品集</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23303030'/%3E%3Cellipse cx='32' cy='32' rx='21' ry='15' fill='%2328efc2'/%3E%3Ccircle cx='29' cy='32' r='6' fill='%231d1d1d'/%3E%3C/svg%3E" />
+    <link rel="preload" href="./fonts/smiley-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/six-caps.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回首页">
+        <span class="brand-eye" aria-hidden="true"><i></i></span>
+        <span>游点达工作室</span>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#about">关于我</a>
+        <a href="#games">游戏</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="overline">INDEPENDENT GAME CREATOR</p>
+          <h1 id="hero-title"><span>aDaEngine</span><em>阿达</em></h1>
+          <p class="hero-intro">独立游戏设计与开发。<br />把脑海里的想法，做成可以玩的东西。</p>
+          <a class="hero-link" href="#games">查看游戏作品</a>
+        </div>
+
+        <div class="hero-logo" aria-label="游点达角色 Logo。帽子上的眼睛会跟随指针。">
+          <div class="logo-panel" aria-hidden="true"></div>
+          <div class="character-art" id="character-art">
+            <img src="./assets/yodda-game-mascot.png" width="825" height="825" alt="游点达工作室角色 Logo" />
+            <span class="hat-eye" id="hat-eye" aria-hidden="true"><span class="hat-pupil"></span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="section-label"><span>01</span><span>ABOUT</span></div>
+        <div class="about-content">
+          <h2 id="about-title">PLAYER<br />FIRST.<small>个人创作，玩家优先。</small></h2>
+          <div class="about-copy">
+            <p>感谢你玩我的游戏(*^_^*)</p>
+            <p>我是aDaEngine阿达 ，一名游戏策划，一名独立游戏开发者，也是一名玩家。</p>
+            <p>目前已参与制作过超10+款小游戏，还将继续不断积累游戏设计相关的知识理论，梦想做出一款打动自己，打动玩家的游戏。</p>
+            <p>目前在一家独立游戏公司实习ing</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="games" id="games" aria-labelledby="games-title">
+        <div class="section-label section-label-light"><span>02</span><span>GAME PACK</span></div>
+        <div class="games-heading">
+          <h2 id="games-title">MY GAMES<small>我的游戏</small></h2>
+          <p>每个卡包对应一个游戏项目。</p>
+        </div>
+
+        <div class="pack-flow" aria-label="游戏项目卡包循环列表">
+          <div class="pack-track">
+            <div class="pack-group">
+              <button class="game-pack" type="button" aria-label="打开推箱似海" data-game="07" data-title="推箱似海" data-href="./game.html?id=07">
+                <img class="pack-art" src="./assets/cargo-tides-pack-v2.png" alt="" />
+              </button>
+              <button class="game-pack" type="button" aria-label="打开 Soul Rabbit" data-game="06" data-title="Soul Rabbit" data-href="./game.html?id=06">
+                <img class="pack-art" src="./assets/soul-rabbit-pack.png" alt="" />
+              </button>
+              <button class="game-pack pack-peach" type="button" aria-label="打开幸运牌" data-game="01" data-title="幸运牌" data-href="./game.html?id=01">
+                <img class="pack-art" src="./assets/lucky-cards-pack.png" alt="" />
+                <span class="pack-code">GAME / 01</span>
+                <strong>幸运牌</strong>
+                <small>幸运牌 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-orange" type="button" aria-label="打开牛顿牌" data-game="02" data-title="牛顿牌" data-href="./game.html?id=02">
+                <img class="pack-art" src="./assets/newton-pack.png" alt="" />
+                <span class="pack-code">GAME / 02</span>
+                <strong>牛顿牌</strong>
+                <small>牛顿牌 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-blue" type="button" aria-label="打开花园之外" data-game="03" data-title="花园之外" data-href="./game.html?id=03">
+                <img class="pack-art" src="./assets/garden-pack.png" alt="" />
+                <span class="pack-code">GAME / 03</span>
+                <strong>花园之外</strong>
+                <small>花园之外 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-green" type="button" aria-label="打开请标注" data-game="04" data-title="请标注" data-href="./game.html?id=04">
+                <img class="pack-art" src="./assets/please-mark-pack.png" alt="" />
+                <span class="pack-code">GAME / 04</span>
+                <strong>请标注</strong>
+                <small>请标注 · OPEN PACK</small>
+              </button>
+              <button class="game-pack" type="button" aria-label="打开技能推箱子" data-game="05" data-title="技能推箱子" data-href="./game.html?id=05">
+                <img class="pack-art" src="./assets/skill-sokoban-pack.png" alt="" />
+              </button>
+            </div>
+            <div class="pack-group" aria-hidden="true">
+              <button class="game-pack" type="button" tabindex="-1" data-game="07" data-title="推箱似海" data-href="./game.html?id=07">
+                <img class="pack-art" src="./assets/cargo-tides-pack-v2.png" alt="" />
+              </button>
+              <button class="game-pack" type="button" tabindex="-1" data-game="06" data-title="Soul Rabbit" data-href="./game.html?id=06">
+                <img class="pack-art" src="./assets/soul-rabbit-pack.png" alt="" />
+              </button>
+              <button class="game-pack pack-peach" type="button" tabindex="-1" data-game="01" data-title="幸运牌" data-href="./game.html?id=01">
+                <img class="pack-art" src="./assets/lucky-cards-pack.png" alt="" loading="lazy" /><span class="pack-code">GAME / 01</span><strong>幸运牌</strong><small>幸运牌 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-orange" type="button" tabindex="-1" data-game="02" data-title="牛顿牌" data-href="./game.html?id=02">
+                <img class="pack-art" src="./assets/newton-pack.png" alt="" loading="lazy" /><span class="pack-code">GAME / 02</span><strong>牛顿牌</strong><small>牛顿牌 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-blue" type="button" tabindex="-1" data-game="03" data-title="花园之外" data-href="./game.html?id=03">
+                <img class="pack-art" src="./assets/garden-pack.png" alt="" loading="lazy" /><span class="pack-code">GAME / 03</span><strong>花园之外</strong><small>花园之外 · OPEN PACK</small>
+              </button>
+              <button class="game-pack pack-green" type="button" tabindex="-1" data-game="04" data-title="请标注" data-href="./game.html?id=04">
+                <img class="pack-art" src="./assets/please-mark-pack.png" alt="" loading="lazy" /><span class="pack-code">GAME / 04</span><strong>请标注</strong><small>请标注 · OPEN PACK</small>
+              </button>
+              <button class="game-pack" type="button" aria-label="打开技能推箱子" data-game="05" data-title="技能推箱子" data-href="./game.html?id=05" tabindex="-1">
+                <img class="pack-art" src="./assets/skill-sokoban-pack.png" alt="" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="section-label"><span>03</span><span>CONTACT</span></div>
+        <div class="contact-content">
+          <h2 id="contact-title">FIND ME<small>找到我</small></h2>
+          <ul class="social-links">
+            <li>
+              <a href="https://space.bilibili.com/399959928?spm_id_from=333.1007.0.0" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="10" width="24" height="17" rx="4" />
+                  <path d="m10 5 5 5m7-5-5 5M9 18l4-2m6 0 4 2m-9 3 2 1.5 2-1.5" />
+                </svg>
+                <span>Bilibili</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://xhslink.cn/o/6WoarPzS7zV" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="4" width="20" height="24" rx="4" />
+                  <path d="M17 4v10l3.5-2.5L24 14V4M11 17h10m-10 5h7" />
+                </svg>
+                <span>小红书</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.taptap.cn/user/741836731" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 10h10a6 6 0 0 1 5.8 4.5l2 7.6a3 3 0 0 1-5 2.9l-4-3.5h-7.6l-4 3.5a3 3 0 0 1-5-2.9l2-7.6A6 6 0 0 1 11 10Z" />
+                  <path d="M8.5 16h6m-3-3v6m8-3h.1m3.4 2.5h.1M16 6V4" />
+                </svg>
+                <span>TapTap</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <div class="pack-opening" id="pack-opening" hidden aria-hidden="true">
+      <div class="opening-stage" role="status" aria-live="polite">
+        <div class="opening-pack" id="opening-pack">
+          <div class="opening-piece opening-piece-top"><img class="opening-pack-art" src="./assets/card-pack.png" alt="" /><span id="opening-code">GAME / 01</span></div>
+          <div class="opening-piece opening-piece-bottom"><img class="opening-pack-art" src="./assets/card-pack.png" alt="" /><strong id="opening-title">游戏项目 01</strong><small>OPEN</small></div>
+        </div>
+        <p>正在打开游戏内容</p>
+      </div>
+    </div>
+
+    <footer>
+      <strong>游点达工作室</strong>
+      <span>aDaEngine 阿达</span>
+      <a href="#top">回到顶部</a>
+    </footer>
+  </body>
+</html>
